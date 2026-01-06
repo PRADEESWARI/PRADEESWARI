@@ -2,8 +2,6 @@
 🎓 Cybersecurity Student | Problem Solver | Full-Stack Developement
 <br/>🔐 Passionate about building secure, real-world systems and understanding how attacks work to defend against them.
 
----
-
 ## 🚀About Me
 - Cybersecurity student with hands-on project experience  
 - Experience in Python, C, Core Java
