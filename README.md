@@ -1,11 +1,10 @@
 # Hi, I'm Pradeeswari R 👋
 🎓 Cybersecurity Student | Problem Solver | Full-Stack Developement
-🔐 Passionate about building secure, real-world systems and understanding how attacks work to defend against them.
+<br/>🔐 Passionate about building secure, real-world systems and understanding how attacks work to defend against them.
 
 ---
 
 ## 🚀About Me
-
 - Cybersecurity student with hands-on project experience  
 - Experience in Python, C, Core Java
 - Focused on practical, defensive security projects (not just theory)
@@ -14,7 +13,6 @@
 ---
 
 ## 🧠Skills and Technologies
-
 ### 🔐Cybersecurity
 - Network Security
 - Intrusion Detection Systems (IDS)
@@ -43,7 +41,6 @@
 ---
 
 ## 🛠️Featured Projects
-
 ### Beyond-Logs-A-Zero-Log-Attack-Surface-Detection-Predictor
 - Real-time defensive security system for detecting active threats and misconfigurations
 - Monitors honeypot activity, configuration drift, and missing security alerts in live environments
@@ -62,7 +59,6 @@
 ---
 
 ## 📚Academic Interests
-
 - Computer Networks
 - Algorithms and Complexity
 - Database Systems
@@ -71,7 +67,6 @@
 ---
 
 ## 🏆What Makes Me Different?
-
 - Security-first thinking in every project
 - Clean, readable, and structured code
 - Practical implementations over purely theoretical work
